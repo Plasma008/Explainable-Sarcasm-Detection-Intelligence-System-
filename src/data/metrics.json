@@ -1,0 +1,85 @@
+{
+  "models": [
+    {
+      "id": "tfidf_lr",
+      "name": "TF-IDF + Logistic Regression",
+      "shortName": "TF-IDF LR",
+      "accuracy": 0.847,
+      "precision": 0.851,
+      "recall": 0.838,
+      "f1": 0.844,
+      "auc": 0.921,
+      "trainingTime": "2.3s",
+      "parameters": "~15K",
+      "type": "Classical ML",
+      "color": "#3B82F6"
+    },
+    {
+      "id": "svm",
+      "name": "Support Vector Machine",
+      "shortName": "SVM",
+      "accuracy": 0.861,
+      "precision": 0.869,
+      "recall": 0.849,
+      "f1": 0.859,
+      "auc": 0.934,
+      "trainingTime": "8.7s",
+      "parameters": "~25K",
+      "type": "Classical ML",
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "lstm",
+      "name": "Bidirectional LSTM",
+      "shortName": "Bi-LSTM",
+      "accuracy": 0.878,
+      "precision": 0.882,
+      "recall": 0.871,
+      "f1": 0.876,
+      "auc": 0.951,
+      "trainingTime": "4m 12s",
+      "parameters": "2.1M",
+      "type": "Deep Learning",
+      "color": "#10B981"
+    },
+    {
+      "id": "distilbert",
+      "name": "DistilBERT Fine-tuned",
+      "shortName": "DistilBERT",
+      "accuracy": 0.934,
+      "precision": 0.941,
+      "recall": 0.928,
+      "f1": 0.934,
+      "auc": 0.982,
+      "trainingTime": "18m 47s",
+      "parameters": "66M",
+      "type": "Transformer",
+      "color": "#F59E0B"
+    },
+    {
+      "id": "hybrid",
+      "name": "Hybrid Ensemble",
+      "shortName": "Ensemble",
+      "accuracy": 0.948,
+      "precision": 0.952,
+      "recall": 0.943,
+      "f1": 0.947,
+      "auc": 0.991,
+      "trainingTime": "23m 05s",
+      "parameters": "68M+",
+      "type": "Ensemble",
+      "color": "#EF4444"
+    }
+  ],
+  "dataset": {
+    "total": 26709,
+    "sarcastic": 13634,
+    "notSarcastic": 13075,
+    "trainSize": 21367,
+    "testSize": 5342,
+    "avgWordCount": 8.7,
+    "maxWordCount": 32,
+    "minWordCount": 2,
+    "source": "News Headlines (The Onion + HuffPost)"
+  }
+}

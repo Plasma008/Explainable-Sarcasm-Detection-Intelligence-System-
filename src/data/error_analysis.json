@@ -1,0 +1,135 @@
+{
+  "false_positives": [
+    {
+      "id": "fp1",
+      "text": "Scientists Discover New Species Of Bird That Is Objectively Perfect",
+      "true_label": "sarcastic",
+      "predicted_label": "not_sarcastic",
+      "confidence": 0.61,
+      "model": "TF-IDF LR",
+      "reason": "Lacks typical irony markers; 'objectively perfect' missed as hyperbole",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fp2",
+      "text": "Local Man Incredibly Proud Of Knowing How To Use A Semicolon",
+      "true_label": "sarcastic",
+      "predicted_label": "not_sarcastic",
+      "confidence": 0.57,
+      "model": "SVM",
+      "reason": "Achievement framing without negative signal words",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fp3",
+      "text": "Nation's Bravest Man Somehow Managed To Ask For Extra Napkins",
+      "true_label": "sarcastic",
+      "predicted_label": "not_sarcastic",
+      "confidence": 0.54,
+      "model": "Bi-LSTM",
+      "reason": "Contextual contrast between 'bravest' and mundane act requires world knowledge",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fp4",
+      "text": "Heroic Neighbor's Brave Decision To Water Plants During Water Shortage",
+      "true_label": "sarcastic",
+      "predicted_label": "not_sarcastic",
+      "confidence": 0.52,
+      "model": "TF-IDF LR",
+      "reason": "Model focused on 'heroic' without detecting contradiction",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fp5",
+      "text": "Report: Drinking Coffee Every Day May Be Just The Thing You Needed",
+      "true_label": "sarcastic",
+      "predicted_label": "not_sarcastic",
+      "confidence": 0.65,
+      "model": "SVM",
+      "reason": "Positive framing with health context; irony requires pragmatic reading",
+      "difficulty": "medium"
+    }
+  ],
+  "false_negatives": [
+    {
+      "id": "fn1",
+      "text": "Congress Approves Bill Requiring All Americans To Speak Clearly Into Phone",
+      "true_label": "not_sarcastic",
+      "predicted_label": "sarcastic",
+      "confidence": 0.69,
+      "model": "TF-IDF LR",
+      "reason": "Legislative language with unusual mandate triggered sarcasm detection",
+      "difficulty": "hard"
+    },
+    {
+      "id": "fn2",
+      "text": "New Study Links Excessive Social Media Use To Lower Life Satisfaction",
+      "true_label": "not_sarcastic",
+      "predicted_label": "sarcastic",
+      "confidence": 0.63,
+      "model": "SVM",
+      "reason": "Negative framing of common topic confused model",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fn3",
+      "text": "Man Arrested After Posting Threats Online",
+      "true_label": "not_sarcastic",
+      "predicted_label": "sarcastic",
+      "confidence": 0.58,
+      "model": "Bi-LSTM",
+      "reason": "Short text without enough context led to misclassification",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fn4",
+      "text": "Government Officials Meet To Discuss Climate Change Solutions",
+      "true_label": "not_sarcastic",
+      "predicted_label": "sarcastic",
+      "confidence": 0.55,
+      "model": "TF-IDF LR",
+      "reason": "Topic often appears in satirical contexts; distribution shift",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fn5",
+      "text": "Scientists Warn Ocean Temperatures Rising At Unprecedented Rate",
+      "true_label": "not_sarcastic",
+      "predicted_label": "sarcastic",
+      "confidence": 0.59,
+      "model": "SVM",
+      "reason": "Alarmist language pattern overlaps with satirical headlines",
+      "difficulty": "medium"
+    }
+  ],
+  "hard_samples": [
+    {
+      "id": "hs1",
+      "text": "Study Finds People With More Friends Happier",
+      "difficulty_score": 0.92,
+      "disagreement": 3,
+      "models_correct": ["DistilBERT", "Ensemble"],
+      "models_wrong": ["TF-IDF LR", "SVM", "Bi-LSTM"],
+      "true_label": "not_sarcastic"
+    },
+    {
+      "id": "hs2",
+      "text": "Nation's Widows Reportedly Doing Just Fine",
+      "difficulty_score": 0.89,
+      "disagreement": 2,
+      "models_correct": ["DistilBERT", "Ensemble", "Bi-LSTM"],
+      "models_wrong": ["TF-IDF LR", "SVM"],
+      "true_label": "sarcastic"
+    },
+    {
+      "id": "hs3",
+      "text": "Local Restaurant Introduces New Menu Item",
+      "difficulty_score": 0.85,
+      "disagreement": 4,
+      "models_correct": ["Ensemble"],
+      "models_wrong": ["TF-IDF LR", "SVM", "Bi-LSTM", "DistilBERT"],
+      "true_label": "not_sarcastic"
+    }
+  ]
+}

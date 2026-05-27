@@ -1,0 +1,92 @@
+{
+  "samples": [
+    {
+      "id": 1,
+      "headline": "Area Man Somehow Manages To Make Coffee Wrong Every Single Morning",
+      "is_sarcastic": 1,
+      "confidence": 0.94,
+      "intensity": 88,
+      "cue_words": ["somehow", "manages", "wrong", "every single"],
+      "literal_meaning": "A local resident makes coffee incorrectly each morning.",
+      "hidden_meaning": "The extraordinary effort to fail at something so trivial is being mocked.",
+      "models": {"tfidf_lr": 1, "svm": 1, "lstm": 1, "distilbert": 1, "hybrid": 1}
+    },
+    {
+      "id": 2,
+      "headline": "Scientists Discover Breakthrough Cancer Treatment Using Common Household Item",
+      "is_sarcastic": 0,
+      "confidence": 0.89,
+      "intensity": 12,
+      "cue_words": [],
+      "literal_meaning": "Researchers have found a cancer treatment from everyday materials.",
+      "hidden_meaning": null,
+      "models": {"tfidf_lr": 0, "svm": 0, "lstm": 0, "distilbert": 0, "hybrid": 0}
+    },
+    {
+      "id": 3,
+      "headline": "Nation's Bridges Surprisingly Still Standing",
+      "is_sarcastic": 1,
+      "confidence": 0.91,
+      "intensity": 82,
+      "cue_words": ["surprisingly", "still standing"],
+      "literal_meaning": "Bridges in the country remain intact.",
+      "hidden_meaning": "Implies infrastructure is so neglected that it's remarkable anything is standing at all.",
+      "models": {"tfidf_lr": 1, "svm": 1, "lstm": 1, "distilbert": 1, "hybrid": 1}
+    },
+    {
+      "id": 4,
+      "headline": "Report: World's Doctors Now Recommending At Least An Hour Of Not Thinking About Work Each Day",
+      "is_sarcastic": 1,
+      "confidence": 0.96,
+      "intensity": 93,
+      "cue_words": ["now recommending", "at least", "not thinking about work"],
+      "literal_meaning": "Medical professionals advise reducing work-related thoughts.",
+      "hidden_meaning": "Satirizes how overworked modern society is — as if avoiding work thoughts requires medical advice.",
+      "models": {"tfidf_lr": 1, "svm": 1, "lstm": 1, "distilbert": 1, "hybrid": 1}
+    },
+    {
+      "id": 5,
+      "headline": "Federal Reserve Raises Interest Rates For Third Time This Year",
+      "is_sarcastic": 0,
+      "confidence": 0.93,
+      "intensity": 5,
+      "cue_words": [],
+      "literal_meaning": "The Federal Reserve has increased interest rates again.",
+      "hidden_meaning": null,
+      "models": {"tfidf_lr": 0, "svm": 0, "lstm": 0, "distilbert": 0, "hybrid": 0}
+    },
+    {
+      "id": 6,
+      "headline": "Heroic Dog Remembers Where Bone Was Buried",
+      "is_sarcastic": 1,
+      "confidence": 0.87,
+      "intensity": 76,
+      "cue_words": ["heroic"],
+      "literal_meaning": "A dog located its buried bone.",
+      "hidden_meaning": "Using 'heroic' for a mundane dog behavior mocks how we anthropomorphize pets.",
+      "models": {"tfidf_lr": 0, "svm": 1, "lstm": 1, "distilbert": 1, "hybrid": 1}
+    },
+    {
+      "id": 7,
+      "headline": "Climate Scientists Release Report On Rising Global Temperatures",
+      "is_sarcastic": 0,
+      "confidence": 0.91,
+      "intensity": 8,
+      "cue_words": [],
+      "literal_meaning": "Climate researchers have published a new report on temperature trends.",
+      "hidden_meaning": null,
+      "models": {"tfidf_lr": 0, "svm": 0, "lstm": 0, "distilbert": 0, "hybrid": 0}
+    },
+    {
+      "id": 8,
+      "headline": "Local Man Celebrates Birthday By Doing Exact Same Things He Does Every Day",
+      "is_sarcastic": 1,
+      "confidence": 0.95,
+      "intensity": 91,
+      "cue_words": ["celebrates", "exact same things", "every day"],
+      "literal_meaning": "A person spent their birthday engaged in routine activities.",
+      "hidden_meaning": "Ironically frames the most ordinary day as a celebration, highlighting the monotony of adult life.",
+      "models": {"tfidf_lr": 1, "svm": 1, "lstm": 1, "distilbert": 1, "hybrid": 1}
+    }
+  ]
+}
